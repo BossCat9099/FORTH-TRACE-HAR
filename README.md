@@ -29,9 +29,9 @@ Activity 8 (Stand→Sit): **30.2%** acceleration outliers
 Activity 11: **25.0%** magnetometer outliers
 Magnetometer: **Cleanest** (<1% average)
 ```
-- **Custom k-means**: **Stable 5.0%** outliers (n=3,5,7) ![3D Clusters](task3_7_3d_kmeans_outliers_part0.jpg)
-- **Z-Score**: k=3,3.5,4 validation ![Z-Score](task3_4_zscore_outliers_part0.jpg)
-- **DBSCAN Bonus**: **25.5%** density outliers ![DBSCAN](task3_7_1_dbscan_part0.jpg)
+- **Custom k-means**: **Stable 5.0%** outliers (n=3,5,7) ![3D Clusters](task3_7_3d_kmeans_outliers_part0.png)
+- **Z-Score**: k=3,3.5,4 validation ![Z-Score](task3_4_zscore_outliers_part0.png)
+- **DBSCAN Bonus**: **25.5%** density outliers ![DBSCAN](task3_7_1_dbscan_part0.png)
 
 ### **Feature Engineering Achievements**
 ```
@@ -42,9 +42,9 @@ PCA Compression:
 ✅ **11 components** = 75% variance (**94% reduction**!)
 ✅ Top 5 components: **62.1%** variance
 ```
-![PCA Analysis](task4_3_pca_variance_part0.jpg)
+![PCA Analysis](task4_3_pca_variance_part0.png)
 
-**Feature Selection** ![Fisher vs ReliefF](task4_6_selection_comparison_part0.jpg):
+**Feature Selection** ![Fisher vs ReliefF](task4_6_selection_comparison_part0.png):
 ```
 Fisher Top 10: [172,170,10,110,102,112,100,19,18,28]
 ReliefF Top 10: [10,83,100,80,89,88,84,170,176,172]
@@ -80,13 +80,13 @@ Total: **180 discriminative features**
 ## 🖼️ Visual Results Gallery
 
 ### **Data Quality Analysis**
-![All Devices Boxplots](task3_1_all_devices_activities_part0.jpg)
+![All Devices Boxplots](task3_1_all_devices_activities_part0.png)
 
 ### **Advanced Outlier Detection**
-![k-means 3D](task3_7_3d_kmeans_outliers_part0.jpg)      ![DBSCAN](task3_7_1_dbscan_part0.jpg)
+![k-means 3D](task3_7_3d_kmeans_outliers_part0.png)      ![DBSCAN](task3_7_1_dbscan_part0.png)
 
 ### **Feature Engineering**
-![PCA Scree Plot](task4_3_pca_variance_part0.jpg)           ![Selection Comparison](task4_6_selection_comparison_part0.jpg)
+![PCA Scree Plot](task4_3_pca_variance_part0.png)           ![Selection Comparison](task4_6_selection_comparison_part0.png)
 
 ## 🛠️ One-Command Reproduction
 
