@@ -82,11 +82,7 @@ Total: **180 discriminative features**
 ### **Data Quality Analysis**
 ![All Devices Boxplots](task3_1_all_devices_activities_part0.png)
 
-### **Advanced Outlier Detection**
-![k-means 3D](task3_7_3d_kmeans_outliers_part0.png)      ![DBSCAN](task3_7_1_dbscan_part0.png)
 
-### **Feature Engineering**
-![PCA Scree Plot](task4_3_pca_variance_part0.png)           ![Selection Comparison](task4_6_selection_comparison_part0.png)
 
 ## 🛠️ One-Command Reproduction
 
